@@ -7,4 +7,4 @@ editions/<edition_id>/manifest.json      edition metadata + per-page size and sh
 editions/<edition_id>/pages/NNN.webp     page images (001..N)
 ```
 
-Editions: `dar_almaarifa` (Dar al-Maarifa colour-tajweed mushaf, 604 pages).
+Editions: `dar_almaarifa` (Dar al-Maarifa colour-tajweed mushaf, 604 pages, 960x1389, manifest v2).
